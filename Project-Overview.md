@@ -1,12 +1,17 @@
 # RC Ambulance Simulation: An Obstacle Aware Shortest Pathfinding Vehicle
 - project overview + scenario
+This project simulates an emergency **autonomous**??? vehicle navigating an urban area using intelligent pathfinding and real-time object detection.
+- goal
+- ML model
+- concepts used?
 
 # Deliverables and Key Performance Indicators
-1. Shortest Path Navigation: Car will reach a pre-determined destination using the shortest available path, determined using ML
-2. Obstacle Avoidance: Car will avoid obstacles with 90% accuracy
-3. Ultrasonic sensor integration: Sensor will reliably detect objects near the car
-4. Wireless Communication: BLE communication between the car and base node
-5. Web Dashboard: Real-time map displaying path of the car and obstacles near the car 
+1. Shortest Path Navigation: RC car will reach a pre-determined destination using the shortest available path, determined using ML, on a known map. RC car will reach the destination within 10% of the optimal path length.
+2. Obstacle Avoidance: RC car will re-route to avoid obstacles with 90% accuracy
+- are we doing autonomous??
+3. Ultrasonic sensor integration: Sensor will detect objects near the car with an error margin of 2cm.
+4. Wireless Communication: BLE communication between the car and base node with successful updates each second.
+5. Web Dashboard: Real-time (1s delay) map displaying path of the car and obstacles near the car.
 
 # System Overview
 ## Hardware Architecture
