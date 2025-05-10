@@ -3,4 +3,4 @@
 # Task Allocation
 
 # Timeline
-- Gantt Chart
+View the project timeline [here](https://github.com/users/s-shalomi/projects/1)
