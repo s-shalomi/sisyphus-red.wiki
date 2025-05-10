@@ -15,6 +15,10 @@
 ## Software flow chart
 - top level implementation (mote and pc)
 
+# Equipment
+- RC Stunt Car
+- Ultrasonic Sensor
+
 # Sensor Integration
 - Ultrasonic sensor to detect nearby objects
 
