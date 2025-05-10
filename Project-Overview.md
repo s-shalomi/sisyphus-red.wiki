@@ -10,8 +10,8 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 2. Obstacle Avoidance: RC car will re-route to avoid obstacles with 90% accuracy
 - are we doing autonomous??
 3. Ultrasonic sensor integration: Sensor will detect objects near the car with an error margin of 2cm.
-4. Wireless Communication: BLE communication between the car and base node with successful updates each second.
-5. Web Dashboard: Real-time (1s delay) map displaying path of the car and obstacles near the car.
+4. Wireless Communication: BLE communication between the car and base node with successful updates each 500ms-1s.
+5. Web Dashboard: Real-time (500ms-1s delay) map displaying path of the car and obstacles near the car.
 
 # System Overview
 ## Hardware Architecture
@@ -28,10 +28,20 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 - Ultrasonic sensor to detect nearby objects
 
 # Network Communication
-- What is thenetwork topology or IoT protocols used? 
+- What is the network topology or IoT protocols used? 
 - What protocols are used and how?
 - What sort of data rate is required? 
 - You must also include a message protocol diagram. 
+
+## Network Topology and IoT Protocols
+- base node...
+- RC car transmits position and obstacle status over BLE to base node
+- Base node serializes data using JSON and sends it to the PC over UART
+- HTTPS is used between the PC and web dashboard to display the position and obstacle data
+
+## Data
+
+## Message Protocol Diagram
 
 # Algorithm Schemes
 
