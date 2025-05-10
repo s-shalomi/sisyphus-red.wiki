@@ -1,5 +1,5 @@
 # RC Ambulance Simulation: An Obstacle Aware Shortest Pathfinding Vehicle
-- project overview + scenario
+- project overview + scenario  
 This project simulates an emergency **autonomous**??? vehicle navigating an urban area using intelligent pathfinding and real-time object detection.
 - goal
 - ML model
