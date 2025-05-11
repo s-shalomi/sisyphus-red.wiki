@@ -12,6 +12,7 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 4. Data fusion: Position of the car will be determined based on data using an accelerometer and wheel odometry.
 5. Wireless Communication: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
 6. Web Dashboard: Real-time (500ms-1s delay) map position and velocity of the car and distance to obstacles near the car.
+7. Both the finalised map and the position of the radio controlled car is displayed on the m2 core viewer
 
 # System Overview
 ## Hardware Architecture
