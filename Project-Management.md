@@ -15,6 +15,7 @@
 | UART to PC | Send data to PC | Senuri     |
 | PC to Dashboard | Create and receive data on dashboard | Senuri     |
 | GPS on M5 Core2 | Display path | Row 2 Col 3     |
+| System Integration and Testing | All components work together | All |
 
 # Timeline
 View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
