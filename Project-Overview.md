@@ -6,12 +6,12 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 - concepts used?
 
 # Deliverables and Key Performance Indicators
-1. Shortest Path Navigation: RC car will reach a pre-determined destination using the shortest available path, determined using ML, on a known map. RC car will reach the destination within 10% of the optimal path length.
+1. Shortest Path Navigation: RC car will reach a pre-determined destination using the shortest available path, determined using **Dijksta/A***, on a known map. RC car will reach the destination within 10% of the optimal path length.
 2. Obstacle Avoidance: RC car will re-route to avoid obstacles with 90% accuracy
-- are we doing autonomous??
 3. Ultrasonic sensor integration: Sensor will detect objects near the car with an error margin of 2cm.
-4. Wireless Communication: BLE communication between the car and base node with successful updates each 500ms-1s.
-5. Web Dashboard: Real-time (500ms-1s delay) map displaying path of the car and obstacles near the car.
+4. Data fusion: Position of the car will be determined based on data using an accelerometer and wheel odometry.
+5. Wireless Communication: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
+6. Web Dashboard: Real-time (500ms-1s delay) map position and velocity of the car and distance to obstacles near the car.
 
 # System Overview
 ## Hardware Architecture
