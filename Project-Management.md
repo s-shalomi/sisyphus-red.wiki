@@ -11,7 +11,7 @@
 | Pathfinding (Base node) | Find initial shortest path | Senuri     |
 | BLE communication (Sensors) | Send data from sensors on RC car to base every 500ms | Rafay     |
 | BLE communication (Base node) | Receive data from sensors on RC car | Rafay     |
-| Sensor data fusion | Calculate position of car | NOTHING YET |
+| Sensor data fusion | Calculate position of car | Rafay |
 | UART to PC | Send data to PC | Senuri     |
 | PC to Dashboard | Create and receive data on dashboard | Senuri     |
 | GPS on M5 Core2 | Display path | Row 2 Col 3     |
