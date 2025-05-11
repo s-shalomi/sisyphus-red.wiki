@@ -31,7 +31,9 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 - B-L475E-IOT / Thingy52
 
 # Sensor Integration
-- Ultrasonic sensor to detect nearby objects
+- Ultrasonic sensor to detect nearby objects which are rotated using a servo motor.
+- Accelerometer used to the detect the movement of the RC car, sends that data to estimate car positioning
+- Wheel Odometry to count the amount of wheel rotations to help with position estimation.
 
 # Network Communication
 - What is the network topology or IoT protocols used? 
