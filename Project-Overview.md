@@ -15,7 +15,7 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 
 # System Overview
 ## Hardware Architecture
-- block diagram of system
+![](https://imgur.com/9UgGfeN)
 
 ## Software flow chart
 - top level implementation (mote and pc)
