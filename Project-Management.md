@@ -7,7 +7,7 @@
 | Wheel Odometry Integration (Sensor on RC car) | Count wheel rotations to estimate distance | Michael    |
 | Accelerometer Integration (Sensor on RC car) | 	Capture acceleration for position estimation | Rafay     |
 | Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Michael     |
-| Servo control for sonar | Moving the ultrasonic sensors for obstacle detection | Michael     |
+| Servo-controlled Sonar (on RC Car) | Moves the ultrasonic sensors for 360 degrees obstacle detection | Michael     |
 | Map input and parsing (Base node) | Load and parse map grid/graph for pathfinding | Senuri |
 | Pathfinding (Base node) | Find initial shortest path | Senuri     |
 | BLE communication (Sensors) | Send data from sensors on RC car to base every 500ms | Rafay     |
