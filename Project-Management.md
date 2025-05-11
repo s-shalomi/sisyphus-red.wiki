@@ -4,9 +4,9 @@
 
 | Task | Description | Member |
 |-----------------|-----------------|-----------------|
-| Wheel Odometry Integration (Sensor on RC car) | Count wheel rotations to estimate distance | Row 1 Col 3     |
+| Wheel Odometry Integration (Sensor on RC car) | Count wheel rotations to estimate distance | Michael    |
 | Accelerometer Integration (Sensor on RC car) | 	Capture acceleration for position estimation | Rafay     |
-| Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Row 2 Col 3     |
+| Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Michael     |
 | Map input and parsing (Base node) | Load and parse map grid/graph for pathfinding | Senuri |
 | Pathfinding (Base node) | Find initial shortest path | Senuri     |
 | BLE communication (Sensors) | Send data from sensors on RC car to base every 500ms | Rafay     |
@@ -14,7 +14,7 @@
 | Sensor data fusion | Calculate position of car | Rafay |
 | UART to PC | Send data to PC | Senuri     |
 | PC to Dashboard | Create and receive data on dashboard | Senuri     |
-| GPS on M5 Core2 | Display path | Row 2 Col 3     |
+| GPS on M5 Core2 | Display path | Michael     |
 | System Integration and Testing | All components work together | All |
 
 # Timeline
