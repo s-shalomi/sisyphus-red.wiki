@@ -14,6 +14,7 @@
 | Sensor data fusion | Calculate position of car | Row 2 Col 3     |
 | UART to PC | Send data to PC | Row 2 Col 3     |
 | PC to Dashboard | Create and receive data on dashboard | Row 2 Col 3     |
+| GPS on M5 Core2 | Display path | Row 2 Col 3     |
 
 # Timeline
 View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
