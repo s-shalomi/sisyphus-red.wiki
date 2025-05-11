@@ -24,6 +24,11 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 # Equipment
 - RC Stunt Car
 - Ultrasonic Sensor
+- Accelerometer
+- Servo motor
+- M5 Core2 Display
+- nrf52840 DK
+- B-L475E-IOT / Thingy52
 
 # Sensor Integration
 - Ultrasonic sensor to detect nearby objects
