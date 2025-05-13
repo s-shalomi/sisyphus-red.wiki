@@ -30,6 +30,16 @@
 ![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
 
 ## Software flow chart
+## PC
+![image](https://github.com/user-attachments/assets/07af1354-dc10-4334-8334-e28b9515adc8)
+## M5 Core2
+![image](https://github.com/user-attachments/assets/e48b4a35-3da5-4ca6-84e0-631bc3977062)
+## Sensors and B-L475E-IOT
+![image](https://github.com/user-attachments/assets/5d5cd3bf-aaf8-483a-86e9-86cea9e23fbd)
+## NRF52840DK
+![image](https://github.com/user-attachments/assets/64f039b2-fd86-4cf7-81c8-80a95cebe7bb)
+
+
 ![4011 drawio](https://github.com/user-attachments/assets/02524750-7c1c-4781-b857-43bbb864eb8f)
 
 # Network Communication
