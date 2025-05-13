@@ -1,5 +1,6 @@
-# Roles
+This page is a live document, detailing the implementation of the project.
 
+# Project Planning
 # Task Allocation
 
 | Task | Description | Member |
@@ -18,5 +19,12 @@
 | GPS on M5 Core2 | Display path | Michael     |
 | System Integration and Testing | All components work together | All |
 
-# Timeline
+## Timeline
 View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
+
+# Progress Flow
+## 10/05/2025
+Initialised wiki to create KPI's and deliverables. 
+
+## 11/05/2025
+Started creating project block diagrams and planning implementation.
