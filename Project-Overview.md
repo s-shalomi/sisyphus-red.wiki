@@ -40,8 +40,6 @@
 ![image](https://github.com/user-attachments/assets/64f039b2-fd86-4cf7-81c8-80a95cebe7bb)
 
 
-![4011 drawio](https://github.com/user-attachments/assets/02524750-7c1c-4781-b857-43bbb864eb8f)
-
 # Network Communication
 ## Network Topology and IoT Protocols
 - B-L475E-IOT transmits position and obstacle data over BLE to the base node
