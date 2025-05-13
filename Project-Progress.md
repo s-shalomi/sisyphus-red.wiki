@@ -1,7 +1,7 @@
 This page is a live document, detailing the implementation of the project.
 
 # Project Planning
-# Task Allocation
+### Task Allocation
 
 | Task | Description | Member |
 |-----------------|-----------------|-----------------|
@@ -19,7 +19,7 @@ This page is a live document, detailing the implementation of the project.
 | GPS on M5 Core2 | Display path | Michael     |
 | System Integration and Testing | All components work together | All |
 
-## Timeline
+### Timeline
 View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 
 # Progress Flow
