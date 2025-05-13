@@ -7,8 +7,6 @@
 6. Web Dashboard: Real-time (500ms-1s delay) map position and velocity of the car and distance to obstacles near the car.
 7. Both the finalised map and the position of the radio controlled car is displayed on the m2 core viewer
 
-## Project Limitations
-
 # System Overview
 ## Equipment
 - RC Stunt Car
@@ -25,7 +23,7 @@
 - Wheel Odometry to count the amount of wheel rotations to help with position estimation.
 
 ## Algorithm Schemes
-- Fusion of accelerometer readings with wheel odometry data **using...**
+- Fusion of accelerometer readings with wheel odometry data **using... Kalman??**
 
 ## Hardware Architecture
 ![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
@@ -34,20 +32,14 @@
 ![4011 drawio](https://github.com/user-attachments/assets/02524750-7c1c-4781-b857-43bbb864eb8f)
 
 # Network Communication
-- What is the network topology or IoT protocols used? 
-- What protocols are used and how?
-- What sort of data rate is required? 
-- You must also include a message protocol diagram. 
-
 ## Network Topology and IoT Protocols
-- base node...
-- RC car transmits position and obstacle status over BLE to base node
-- Base node serializes data using JSON and sends it to the PC over UART
+- B-L475E-IOT transmits position and obstacle data over BLE to the base node
+- Base node serializes data and sends it to the PC over UART
 - HTTPS is used between the PC and web dashboard to display the position and obstacle data
-
-## Data
+- TCP is used between PC and M5 Core2 to display the position of the car and the path to take
 
 ## Message Protocol Diagram
+![image](https://github.com/user-attachments/assets/51b5a970-37d1-4089-a186-fdba8a6c8eaf)
 
 # DIKW Pyramid Abstraction
 
