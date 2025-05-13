@@ -16,6 +16,7 @@
 - M5 Core2 Display
 - nrf52840 DK
 - B-L475E-IOT / Thingy52
+- Wheel encoders
 
 ## Sensor Integration
 - Ultrasonic sensor to detect nearby objects which are rotated using a servo motor.
