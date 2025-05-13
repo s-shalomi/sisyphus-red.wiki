@@ -23,10 +23,6 @@ This project simulates an emergency **autonomous**??? vehicle navigating an urba
 ![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
 
 ## Software flow chart
-![image](https://github.com/user-attachments/assets/e9e063b1-fe9b-4132-b964-71069c2964b8)
-![image](https://github.com/user-attachments/assets/adefb68b-dd37-4b3d-bd89-ba0fb59243c8)
-![image](https://github.com/user-attachments/assets/5b0625a2-80ba-4724-a08a-e5bf8b474511)
-![image](https://github.com/user-attachments/assets/0465ff8b-9d61-41c4-8f11-98348c1a1fae)
 ![4011 drawio](https://github.com/user-attachments/assets/02524750-7c1c-4781-b857-43bbb864eb8f)
 
 
