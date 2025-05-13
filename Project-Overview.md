@@ -25,6 +25,7 @@
 - Wheel Odometry to count the amount of wheel rotations to help with position estimation.
 
 ## Algorithm Schemes
+- Fusion of accelerometer readings with wheel odometry data **using...**
 
 ## Hardware Architecture
 ![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
