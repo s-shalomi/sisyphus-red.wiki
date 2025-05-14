@@ -6,8 +6,8 @@ This project simulates navigating an emergency vehicle through complex environme
 The RC Car is driven on a pre-calculated short path through a 6m x 8m grid, which is displayed on the M5 Core2. A mobile node will be attached to the top of the RC car. As the car is driven through the grid, obstacles are detected and this data is sent via Bluetooth to the Base Node. This data is interpreted, and a new shortest path is calculated and the M5 Core2 is updated with the new path. Obstacle detection is done through two ultrasonic sensors that are rotated with a servo motor for a 360-degree sonar. 
 
 # Team Members
-Rafay Anwar 
-Michael Mendoza
-Senuri Panadura Arachchige
+- Rafay Anwar 
+- Michael Mendoza
+- Senuri Panadura Arachchige
 
 # Repo Structure
