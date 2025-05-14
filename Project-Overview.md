@@ -50,5 +50,43 @@
 ## Message Protocol Diagram
 ![image](https://github.com/user-attachments/assets/51b5a970-37d1-4089-a186-fdba8a6c8eaf)
 
+## Data
+### B-L475E-IOT
+```
+{
+"wheel encoder": {
+  "ticks_left": 12452,
+  "ticks_right": 12387,
+},
+"ultrasonic": {
+  "angle": 90,
+  "distance": 12
+},
+"accelerometer": {
+    "x": 0.12,
+    "y": -0.03,
+    "z": 9.81
+  },
+}
+```
+
+### NRF5284DK
+```
+{
+  "position": {
+    "x": 30,
+    "y": 45
+  },
+  "path: {
+     [
+    { "x": 3, "y": 5 },
+    { "x": 4, "y": 5 },
+    { "x": 5, "y": 5 },
+    { "x": 5, "y": 6 }
+  ]
+  }
+}
+```
+
 # DIKW Pyramid Abstraction
 
