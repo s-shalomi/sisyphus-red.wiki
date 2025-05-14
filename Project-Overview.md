@@ -23,6 +23,10 @@
 - Accelerometer used to the detect the movement of the RC car, sends that data to estimate car positioning
 - Wheel Odometry to count the amount of wheel rotations to help with position estimation.
 
+**What type of data is required? How are
+the sensors integrated?
+**
+
 ## Algorithm Schemes
 - Fusion of accelerometer readings with wheel odometry data **using... Kalman??**
 
