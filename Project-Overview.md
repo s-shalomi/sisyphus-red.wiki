@@ -19,16 +19,12 @@
 - Wheel encoders
 
 ## Sensor Integration
-- Ultrasonic sensor to detect nearby objects which are rotated using a servo motor.
-- Accelerometer used to the detect the movement of the RC car, sends that data to estimate car positioning
-- Wheel Odometry to count the amount of wheel rotations to help with position estimation.
-
-**What type of data is required? How are
-the sensors integrated?
-**
+- Ultrasonic sensors rotated using a servo motor to detect nearby objects in different directions. Distance data of nearby obstacles is collected.   
+- Accelerometer used to the detect the movement of the RC car on the x,y,z axes. This data is used to estimate RC car position. 
+- Wheel encoders are used to count the amount of wheel rotations (ticks) to help with position estimation of RC car. Left and right encoders can be used to determine turning angles. 
 
 ## Algorithm Schemes
-- Fusion of accelerometer readings with wheel odometry data **using... Kalman??**
+- Fusion of accelerometer readings with wheel odometry data using a Kalman filter 
 
 ## Hardware Architecture
 ![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
@@ -104,15 +100,18 @@ Data will be sent between nodes using the following JSON structure.
 1. Data: 
 - Ultrasonic sensor readings: distance measurements
 - Accelerometer readings: raw (x,y,z) acceleration values 
-- Wheel encoder ticks: counts of wheel rotation
-- Time: time of position measurement
+- Wheel encoder ticks: tick counts of wheel rotation for left and right wheels
+- Timestamp: time of position measurement
 2. Information
 - Position of RC car: calculated through data fusion of wheel encoder ticks and accelerometer readings
-- Velocity of RC car: calculated using position of RC car over time 
+- Velocity of RC car: calculated using changes in position of RC car over time 
 - Distance and direction of obstacles: calculated from ultrasonic readings 
-- Re-routed path: calculated through consideration of current position of RC car and nearby obstacles 
+- Current path: sequence of coordinates mapping the shortest path to a destination
+- Re-routed path: a new path calculated through consideration of current position of RC car and nearby obstacles 
 3. Knowledge 
 - Determination of most optimal path to destination 
 - Real time obstacle avoidance behaviour 
+- Location tracking
 4. Wisdom 
 - Realtime pathfinding and obstacle avoidance assistance system
+- Extended for an autonomous navigation system
