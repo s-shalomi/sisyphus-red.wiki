@@ -97,7 +97,7 @@ Data will be sent between nodes using the following JSON structure.
 
 # DIKW Pyramid Abstraction
 
-1. Data: 
+1. ## Data: 
 - Ultrasonic sensor readings: distance measurements
 - Accelerometer readings: raw (x,y,z) acceleration values 
 - Wheel encoder ticks: tick counts of wheel rotation for left and right wheels
