@@ -1,11 +1,11 @@
 # Deliverables and Key Performance Indicators
-1. Shortest Path Navigation: RC car will reach a pre-determined destination using the shortest available path, determined using **Dijksta/A***, on a known map. RC car will reach the destination within 10% of the optimal path length.
-2. Obstacle Avoidance: RC car will re-route to avoid obstacles with 90% accuracy
-3. Ultrasonic sensor integration: Sensor will detect objects near the car with an error margin of 2cm.
-4. Data fusion: Position of the car will be determined based on data using an accelerometer and wheel odometry.
-5. Wireless Communication: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
-6. Web Dashboard: Real-time (500ms-1s delay) map position and velocity of the car and distance to obstacles near the car.
-7. M5 Core2: The position of the car and path is displayed on the M5 Core2 viewer. This is updated in realtime with a 500ms-1s delay. 
+1. **Shortest Path Navigation**: RC car will reach a pre-determined destination using the shortest available path, determined using **Dijksta/A***, on a known map. RC car will reach the destination within 10% of the optimal path length.
+2. **Obstacle Avoidance**: RC car will re-route to avoid obstacles with 90% accuracy
+3. **Obstacle detection**: Ultrasonic sensor will detect objects near the car with an error margin of 2cm.
+4. **Data fusion**: Position of the car will be determined based on data using an accelerometer and wheel odometry.
+5. **Wireless Communication**: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
+6. **Web Dashboard**: Real-time (500ms-1s delay) map position and velocity of the car and distance to obstacles near the car.
+7. **M5 Core2 Viewer**: The position of the car and path is displayed on the M5 Core2 viewer. This is updated in realtime with a 500ms-1s delay. 
 
 # System Overview
 ## Equipment
@@ -74,6 +74,9 @@ Data will be sent between nodes using the following JSON structure.
     "y": -0.03,
     "z": 9.81
   }
+  “time”: {
+     “time”: 12:12:12,
+  }
 }
 ```
 
@@ -83,6 +86,9 @@ Data will be sent between nodes using the following JSON structure.
   "position": {
     "x": 30,
     "y": 45
+  },
+  “time”: {
+    “time”: 12;12;12
   },
   "path": [
     { "x": 3, "y": 5 },
@@ -95,3 +101,15 @@ Data will be sent between nodes using the following JSON structure.
 
 # DIKW Pyramid Abstraction
 
+1. Data: unprocessed outputs 
+- ultrasonic sensor readings: distance measurements
+- accelerometer readings: raw (x,y,z) acceleration values 
+- wheel encoder ticks: counts of wheel rotation
+- time: time of position measurement
+2. Information
+- position of rc car: calculated through data fusion of wheel encoder ticks and accelerometer readings
+- velocity of rc car: calculated using position of rc car over time 
+- distance and direction of obstacles: calculated from ultrasonic readings 
+- re-routed path: calculated through consideration of current position of rc car and nearby obstacles 
+3. Knowledge 
+4. Wisdom 
