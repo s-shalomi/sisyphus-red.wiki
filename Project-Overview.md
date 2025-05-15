@@ -47,11 +47,11 @@ the sensors integrated?
 # Network Communication
 ## Network Topology and IoT Protocols
 The B-L475E-IOT will be placed on the RC car and will be integrated with wheel encoders and ultrasonic sensors attached to the car. This will act as the mobile node and will send information to the base node, the NFM52840DK, via Bluetooth. The base node will then send data over UART to the PC which will connect with a web dashboard and the M5 Core2 via HTTPS and TCP protocols respectively. 
-- *Bluetooth*: B-L475E-IOT transmits position and obstacle data over BLE to the base node
-- Bluetooth: NRF52840 receives position and obstacle data from the mobile node via BLE
-- UART: Base node serializes data and sends it to the PC over UART
-- HTTPS: HTTPS is used between the PC and web dashboard to display the position and obstacle data
-- TCP: TCP is used between PC and M5 Core2 to display the position of the car and the path to take
+- **Bluetooth**: B-L475E-IOT transmits position and obstacle data over BLE to the base node
+- **Bluetooth**: NRF52840 receives position and obstacle data from the mobile node via BLE
+- **UART**: Base node serializes data and sends it to the PC over UART
+- **HTTPS**: HTTPS is used between the PC and web dashboard to display the position and obstacle data
+- **TCP**: TCP is used between PC and M5 Core2 to display the position of the car and the path to take
 
 ## Message Protocol Diagram
 ![image](https://github.com/user-attachments/assets/51b5a970-37d1-4089-a186-fdba8a6c8eaf)
