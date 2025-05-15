@@ -101,15 +101,18 @@ Data will be sent between nodes using the following JSON structure.
 
 # DIKW Pyramid Abstraction
 
-1. Data: unprocessed outputs 
-- ultrasonic sensor readings: distance measurements
-- accelerometer readings: raw (x,y,z) acceleration values 
-- wheel encoder ticks: counts of wheel rotation
-- time: time of position measurement
+1. Data: 
+- Ultrasonic sensor readings: distance measurements
+- Accelerometer readings: raw (x,y,z) acceleration values 
+- Wheel encoder ticks: counts of wheel rotation
+- Time: time of position measurement
 2. Information
-- position of rc car: calculated through data fusion of wheel encoder ticks and accelerometer readings
-- velocity of rc car: calculated using position of rc car over time 
-- distance and direction of obstacles: calculated from ultrasonic readings 
-- re-routed path: calculated through consideration of current position of rc car and nearby obstacles 
+- Position of RC car: calculated through data fusion of wheel encoder ticks and accelerometer readings
+- Velocity of RC car: calculated using position of RC car over time 
+- Distance and direction of obstacles: calculated from ultrasonic readings 
+- Re-routed path: calculated through consideration of current position of RC car and nearby obstacles 
 3. Knowledge 
+- Determination of most optimal path to destination 
+- Real time obstacle avoidance behaviour 
 4. Wisdom 
+- Realtime pathfinding and obstacle avoidance assistance system
