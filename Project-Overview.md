@@ -114,4 +114,4 @@ Data will be sent between nodes using the following JSON structure.
 - Location tracking
 4. Wisdom 
 - Realtime pathfinding and obstacle avoidance assistance system
-- Extended for an autonomous navigation system
+- Can extend for an autonomous navigation system
