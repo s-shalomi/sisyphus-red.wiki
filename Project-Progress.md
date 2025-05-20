@@ -28,3 +28,10 @@ Initialised wiki to create KPI's and deliverables.
 
 ## 11/05/2025
 Started creating project block diagrams and planning implementation.
+
+## 19/05/2025
+Started implementing A* for pathfinding
+
+## 20/05/2025
+Completed shortest path algorithm
+Base node can receive data via BLE
