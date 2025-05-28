@@ -26,7 +26,7 @@
 - Fusion of accelerometer readings with wheel odometry data using a Kalman filter 
 
 ## Hardware Architecture
-![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram.png)
+![](https://github.com/s-shalomi/sisyphus-red/blob/main/img/Block%20diagram%20new.png)
 
 ## Software flow chart
 ## PC
