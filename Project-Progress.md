@@ -35,3 +35,8 @@ View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 ## 20/05/2025
 - Completed shortest path algorithm
 - Base node can receive data via BLE
+
+## 23/05/2025
+- Completed servo control
+- Ultrasonic sensors sends data over bluetooth
+- Decided to remove M5 core display from KPI due to time constraints
