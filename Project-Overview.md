@@ -1,10 +1,9 @@
 # Deliverables and Key Performance Indicators
 1. **Shortest Path Navigation**: RC car will reach a pre-determined destination using the shortest available path, determined using A*, on a known map.
-2. **Obstacle Avoidance**: RC car will re-route to avoid obstacles with 90% accuracy
-3. **Obstacle detection**: Ultrasonic sensor will detect objects near the car with an error margin of 2cm.
-4. **Data fusion**: Position of the car will be determined based on data using an accelerometer and wheel odometry.
-5. **Wireless Communication**: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
-6. **Web Dashboard**: Real-time (1-2s delay) map showing position of the car and obstacles near the car.
+2. **Obstacle Avoidance + Detection**: Ultrasonic sensor will detect objects near the car with an error margin of 2cm and will re-route to avoid obstacles with 90% accuracy 
+3. **Data fusion**: Position of the car will be determined based on data using an accelerometer and a bluetooth mouse.
+4. **Wireless Communication**: BLE communication between the sensors on the car and base node with successful updates each 500ms-1s.
+5. **Web Dashboard**: Real-time (1-3s delay) map showing position of the car and obstacles near the car.
 
 # System Overview
 ## Equipment
