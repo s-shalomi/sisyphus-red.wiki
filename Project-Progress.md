@@ -40,3 +40,10 @@ View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 - Completed servo control
 - Ultrasonic sensors sends data over bluetooth
 - Decided to remove M5 core display from KPI due to time constraints
+
+## 27/05/2025
+- Completed Kalman Filter implementation
+- Created web dashboard
+
+## 28/05/2025
+- Started integration of components
