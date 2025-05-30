@@ -12,7 +12,7 @@ This page is a live document, detailing the implementation of the project.
 | BLE communication (Sensors) | Send data from sensors on RC car to base every 200ms | Rafay     |
 | Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Michael     |
 | Servo-controlled Sonar (on RC Car) | Moves the ultrasonic sensors for 180 degrees obstacle detection | Michael     |
-| BLE communication (mobile node) Send mouse and ultrasonic data from mobile node to base every 200 ms | Rafay     |
+| BLE communication (mobile node) | Send mouse and ultrasonic data from mobile node to base every 200 ms | Rafay     |
 | Map input and parsing (Base node) | Load and parse map grid/graph for pathfinding | Senuri |
 | Pathfinding (Base node) | Find initial shortest path | Senuri     |
 | BLE communication (Base node) | Receive data from sensors on RC car | Senuri |
