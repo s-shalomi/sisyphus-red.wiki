@@ -31,10 +31,17 @@ View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 
 ## 19/05/2025
 - Started implementing A* for pathfinding
+- The mouse can connect to the mobile node and send its velocity
+- The velocity of the mouse is crudely converted to position
 
 ## 20/05/2025
 - Completed shortest path algorithm
 - Base node can receive data via BLE
+
+## 21/05/2025
+- Accelerometer on Thingy:52 is interfaced with
+- Accelerometer data is crudely converted to position
+- Thingy:52 advertises position data over BLE
 
 ## 23/05/2025
 - Completed servo control
@@ -44,6 +51,7 @@ View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 ## 27/05/2025
 - Completed Kalman Filter implementation
 - Created web dashboard
+- Mouse and Accelerometer data is smoothed out and made far more accurate using the kalman filter
 
 ## 28/05/2025
 - Started integration of components
