@@ -5,18 +5,18 @@ This page is a live document, detailing the implementation of the project.
 
 | Task | Description | Member |
 |-----------------|-----------------|-----------------|
-| Wheel Odometry Integration (Sensor on RC car) | Count wheel rotations to estimate distance | Michael    |
+| Bluetooth Mouse Integration (Sensor on RC car) | Use bluetooth mouse to estimate position| Rafay   |
 | Accelerometer Integration (Sensor on RC car) | 	Capture acceleration for position estimation | Rafay     |
+| Sensor data fusion | Calculate position of car | Rafay |
+| BLE communication (Sensors) | Send data from sensors on RC car to base every 200ms | Rafay     |
 | Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Michael     |
-| Servo-controlled Sonar (on RC Car) | Moves the ultrasonic sensors for 360 degrees obstacle detection | Michael     |
+| Servo-controlled Sonar (on RC Car) | Moves the ultrasonic sensors for 180 degrees obstacle detection | Michael     |
+| BLE communication (mobile node) Send mouse and ultrasonic data from mobile node to base every 200 ms | Rafay     |
 | Map input and parsing (Base node) | Load and parse map grid/graph for pathfinding | Senuri |
 | Pathfinding (Base node) | Find initial shortest path | Senuri     |
-| BLE communication (Sensors) | Send data from sensors on RC car to base every 500ms | Rafay     |
-| BLE communication (Base node) | Receive data from sensors on RC car | Rafay     |
-| Sensor data fusion | Calculate position of car | Rafay |
+| BLE communication (Base node) | Receive data from sensors on RC car | Senuri |
 | UART to PC | Send data to PC | Senuri     |
 | PC to Dashboard | Create and receive data on dashboard | Senuri     |
-| GPS on M5 Core2 | Display path | Michael     |
 | System Integration and Testing | All components work together | All |
 
 ### Timeline
