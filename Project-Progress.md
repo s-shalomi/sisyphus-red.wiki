@@ -51,7 +51,10 @@ View the project timeline [here](https://github.com/users/s-shalomi/projects/2)
 ## 27/05/2025
 - Completed Kalman Filter implementation
 - Created web dashboard
-- Mouse and Accelerometer data is smoothed out and made far more accurate using the kalman filter
+- Mouse and Accelerometer data is smoothed out and made far more accurate using 2 different Kalman filters
+- Mouse data is broadcasted to the base node
 
 ## 28/05/2025
 - Started integration of components
+- Both mouse and ultrasonic node data is combined into a packet on the mobile node and sent to the base node
+- The mouse's position and the accelerometers position is combined into a weighted sum that reflects accuracy
