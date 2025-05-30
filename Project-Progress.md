@@ -7,7 +7,7 @@ This page is a live document, detailing the implementation of the project.
 |-----------------|-----------------|-----------------|
 | Bluetooth Mouse Integration (Sensor on RC car) | Use bluetooth mouse to estimate position| Rafay   |
 | Accelerometer Integration (Sensor on RC car) | 	Capture acceleration for position estimation | Rafay     |
-| Sensor accuracy | Sensor values tuned to improve accuracy     |
+| Sensor accuracy | Sensor values tuned to improve accuracy     | Rafay     |
 | Sensor data fusion | Calculate position of car using kalman filter for integration | Rafay |
 | BLE communication (Sensors) | Send data from sensors on RC car to base every 200ms | Rafay     |
 | Ultrasonic Sensor Integration (Sensor on RC car) | Detect nearby obstacles and return distance and direction | Michael     |
